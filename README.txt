@@ -1,0 +1,2 @@
+GALLERY RIVALS — First playable build
+Extract the ZIP. Open index.html in a modern browser. For GitHub Pages, upload the CONTENTS of gallery-rivals to the repository root and enable Pages for that branch/root. No server dependencies. Local browser saves do not sync across devices. Edit questions.js for future weeks. Artwork metadata uses supplied filenames; exact dates are not verified and are omitted. This build uses CSS museum styling and emoji icons, not the approved cinematic mockup artwork. Browser playtesting is still required.
